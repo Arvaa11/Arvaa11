@@ -2,7 +2,7 @@
 
 # Hi, I'm Arwa Mahmood 👋
 
-### Web Developer • React.js • JavaScript • Building Useful Web Products
+### Full stack Web Developer • React.js • Express.js  • MongoDB • Building Useful Web Products
 
 <a href="https://my-portfolio-arwa12.vercel.app/" target="_blank">
   <img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
